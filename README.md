@@ -222,3 +222,6 @@ This project's source code is licensed under the **Apache License 2.0**. See the
 Copyright © 2026 Abhishek Pandey.
 
 The original project branding, logos and proprietary artwork are excluded from the open-source license and remain the intellectual property of their respective owners.
+
+
+
